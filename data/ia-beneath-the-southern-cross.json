@@ -1,0 +1,1977 @@
+{"alternate_locations":{"servers":[{"server":"dn721609.ca.archive.org","dir":"/0/items/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j"}],"workable":[{"server":"dn721609.ca.archive.org","dir":"/0/items/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j"}]},"created":1796965974,"d1":"dn601303.us.archive.org","dir":"/0/items/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j","files":[{"name":"__ia_thumb.jpg","source":"original","mtime":"1639627193","size":"20139","md5":"4df0d0fa558d0bac4c761a191b6bc519","crc32":"7e4de670","sha1":"0df748081721625c666b908ccfa51bd6c86aa8a5","format":"Item Tile","rotation":"0"},{"name":"disc-metadata.json","source":"original","mtime":"1581597170","size":"2090","md5":"1fe3149f526efd384fe5f349b38971d1","crc32":"5a113e72","sha1":"292e05c62f726981ee122b94b0befd145be442ec","format":"JSON"},{"name":"disc1\/01.01. Cow Cocky In Queen Street.afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/01.01. Cow Cocky In Queen Street.mp3","mtime":"1691267696","size":"43136","md5":"32afe486d533501865bc395f06653b26","crc32":"10069d51","sha1":"3f450d1de0ff834b9fda9d157d9f15a718ab8efc"},{"name":"disc1\/01.01. Cow Cocky In Queen Street.mp3","source":"derivative","creator":"Oswald Cheesman And His Orchestra","title":"Cow Cocky In Queen Street","track":"1","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"176","length":"221.42","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691261772","size":"4940057","md5":"2c6e7fc74b437f5c2dd52d3e0a823ca1","crc32":"688141b7","sha1":"532f4b93b067f1fcd88b3e04ac041300cf9a8f4c"},{"name":"disc1\/01.01. Cow Cocky In Queen Street.png","source":"derivative","format":"PNG","original":"disc1\/01.01. Cow Cocky In Queen Street.mp3","mtime":"1691262364","size":"31994","md5":"7b96ab88e0983fdcc3ddc0bae92fd36e","crc32":"7bdd6972","sha1":"a6491f90cf7574c4035a7634eeefe7f9543b2c46"},{"name":"disc1\/01.01. Cow Cocky In Queen Street_spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/01.01. Cow Cocky In Queen Street.mp3","mtime":"1691266590","size":"142073","md5":"2f15533db997a525ad14c8790a2010c1","crc32":"584ba12e","sha1":"17ce05a9da694a9c70c927ad61e606f77dada1c6"},{"name":"disc1\/01.02. Canberra Caprice.afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/01.02. Canberra Caprice.mp3","mtime":"1691267139","size":"19912","md5":"a917bfc69a14c2a63fc562c0f27c2df3","crc32":"e4978a21","sha1":"bb631449997977e41b5382e865c3ba5996f84cd6"},{"name":"disc1\/01.02. Canberra Caprice.mp3","source":"derivative","creator":"Light Concert Orchestra; Kurt Herweg","title":"Canberra Caprice","track":"2","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"174","length":"97.82","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691261779","size":"2201699","md5":"8c32fc0065fe1e3c8ffb1421081ab088","crc32":"95b8140e","sha1":"4a03f586bab047249001b45db1ea8a3fcdec5eac"},{"name":"disc1\/01.02. Canberra Caprice.png","source":"derivative","format":"PNG","original":"disc1\/01.02. Canberra Caprice.mp3","mtime":"1691263968","size":"37883","md5":"b9a61c70cc9a4d4e38c0898b9fd3a89d","crc32":"f4cbe47b","sha1":"45d3330dc891b49acfc33b0ff00ac6540e4821f2"},{"name":"disc1\/01.02. Canberra Caprice_spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/01.02. Canberra Caprice.mp3","mtime":"1691266078","size":"63285","md5":"d8df09e442a13cd06b0fb3e9791e8451","crc32":"3ed015b9","sha1":"524157cb94d63dd43ab608d55913d089316e5dbb"},{"name":"disc1\/01.03. Barley Charlie.afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/01.03. Barley Charlie.mp3","mtime":"1691267320","size":"25352","md5":"e87f635eec8f4d758d106a1d14f4e8d6","crc32":"38a2887a","sha1":"f1149798a1de8066263cf63460aabd292b2640bd"},{"name":"disc1\/01.03. Barley Charlie.mp3","source":"derivative","creator":"A.B.C. Sydney Dance Band; Jim Gussey","title":"Barley Charlie","track":"3","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"181","length":"145.54","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691261788","size":"3365853","md5":"5411a8762028f9bdcedec4db332105fc","crc32":"5a89cb13","sha1":"bde5c00d9af38e3d8373aa81edbf5f928b735a88"},{"name":"disc1\/01.03. Barley Charlie.png","source":"derivative","format":"PNG","original":"disc1\/01.03. Barley Charlie.mp3","mtime":"1691262603","size":"37839","md5":"50e19dcfe959f1eea1f2f61e82b49e3e","crc32":"e1074695","sha1":"6cb607d0dbfaff90b376369c6f27c1c18b27209c"},{"name":"disc1\/01.03. Barley Charlie_spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/01.03. Barley Charlie.mp3","mtime":"1691266108","size":"111208","md5":"230e3af7965733e2ae2506d414f508bd","crc32":"45d6e9d9","sha1":"a2e4235831797b2a0b473ddca870b7091cd7b829"},{"name":"disc1\/01.04. Song Of The Barrier Reef .afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/01.04. Song Of The Barrier Reef .mp3","mtime":"1691267485","size":"44152","md5":"f411aa40f1c803425ca3a8ed6a453df4","crc32":"df123dda","sha1":"4b1a5a9d4e095263406ec03ed94319a3a6cf3189"},{"name":"disc1\/01.04. Song Of The Barrier Reef .mp3","source":"derivative","creator":"Light Concert Orchestra; Kurt Herweg","title":"Song Of The Barrier Reef","track":"4","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"181","length":"205.34","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691261801","size":"4717597","md5":"96b8f1bc401f2d3fbfd20f96b2851c11","crc32":"5073f0bb","sha1":"296dc8373e276e30bf915165c14ea1198720926f"},{"name":"disc1\/01.04. Song Of The Barrier Reef .png","source":"derivative","format":"PNG","original":"disc1\/01.04. Song Of The Barrier Reef .mp3","mtime":"1691262691","size":"29905","md5":"ebfec1f42ac4e10016456366ad380c34","crc32":"eeeb6ead","sha1":"0bd3dc1b5c8e2f9ea1be8aaf72d12ce62b156f83"},{"name":"disc1\/01.04. Song Of The Barrier Reef _spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/01.04. Song Of The Barrier Reef .mp3","mtime":"1691266136","size":"136740","md5":"c2a926ff63d6f00e1a6eb6514e55d2c6","crc32":"35969507","sha1":"e5c0e9fa4d1f6dd6697fa95cecf3c6da9dcbe32f"},{"name":"disc1\/01.05. Boonoke Dance .afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/01.05. Boonoke Dance .mp3","mtime":"1691267542","size":"12896","md5":"4bd9bbbc063bfd6c225961ad3f755c19","crc32":"cfa677ad","sha1":"c1a07efcfa17d691c2a60fc673c80b7446436a62"},{"name":"disc1\/01.05. Boonoke Dance .mp3","source":"derivative","creator":"West Australian Symphony Orchestra; John Farnsworth Hall","title":"Boonoke Dance","track":"5","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"199","length":"103.54","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691261808","size":"2642029","md5":"f48f6b96150b9a053fc59531d9a40bd0","crc32":"b8ca7174","sha1":"7ec3d5b06bc2053ae70cebd37e6406290636e198"},{"name":"disc1\/01.05. Boonoke Dance .png","source":"derivative","format":"PNG","original":"disc1\/01.05. Boonoke Dance .mp3","mtime":"1691262181","size":"32937","md5":"af690caa4e0ffb78e4ddcdb06a23460e","crc32":"9a948494","sha1":"38f94a7ac9a23a77e9049d75cc5c40bcef1d53f2"},{"name":"disc1\/01.05. Boonoke Dance _spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/01.05. Boonoke Dance .mp3","mtime":"1691266190","size":"69076","md5":"5cce660bdee4bff059c88349579faf35","crc32":"961e98d3","sha1":"6c261570f5be33922b78d38cad348d4fa6de7c88"},{"name":"disc1\/01.06. Martin Place Midday.afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/01.06. Martin Place Midday.mp3","mtime":"1691267075","size":"83656","md5":"6e9dee5ccfe42845283ec1cc7bd05b74","crc32":"ca77abdb","sha1":"229703adbb69c3d17b3acd5179c59e0eff8474d0"},{"name":"disc1\/01.06. Martin Place Midday.mp3","source":"derivative","creator":"West Australian Symphony Orchestra; John Farnsworth Hall","title":"Martin Place Midday","track":"6","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"182","length":"424.54","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691261833","size":"9744106","md5":"4b9b1d9a778cc7e33b75006dfb0422b5","crc32":"d35e0c2e","sha1":"e349b6e41fc5d2fff07ded51203da4edabc73709"},{"name":"disc1\/01.06. Martin Place Midday.png","source":"derivative","format":"PNG","original":"disc1\/01.06. Martin Place Midday.mp3","mtime":"1691265704","size":"33185","md5":"70696a2a84bb8b510a2338adf956eeb2","crc32":"b2398a39","sha1":"8aee922316d7e2e04600dc7b4ea32e13ea7b2853"},{"name":"disc1\/01.06. Martin Place Midday_spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/01.06. Martin Place Midday.mp3","mtime":"1691266486","size":"202122","md5":"9407ef4f76d8c280aceb2c78eff58612","crc32":"2c82813c","sha1":"044530632298c436ba2349f17e0ea921200a90cc"},{"name":"disc1\/02.01. Waitangi Dance.afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/02.01. Waitangi Dance.mp3","mtime":"1691267608","size":"25416","md5":"5672634355704fd1ef72d8d4e9c8e19e","crc32":"6694999d","sha1":"0dfb83357e7999a12628cd46a9fcefeaa120829a"},{"name":"disc1\/02.01. Waitangi Dance.mp3","source":"derivative","creator":"West Australian Symphony Orchestra; John Farnsworth Hall","title":"Waitangi Dance","track":"1","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"181","length":"124.03","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691261951","size":"2873186","md5":"71dd3a9641d6a324797badf993a1a6ca","crc32":"a8b2c2b5","sha1":"c8669030deda721413204d2927919f2eaa517752"},{"name":"disc1\/02.01. Waitangi Dance.png","source":"derivative","format":"PNG","original":"disc1\/02.01. Waitangi Dance.mp3","mtime":"1691265807","size":"34915","md5":"7824beb11409ed26ac6fcfe92644f8e7","crc32":"a7d8b49a","sha1":"301ed2f84f2ad4cb0a8fef637845312349cccded"},{"name":"disc1\/02.01. Waitangi Dance_spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/02.01. Waitangi Dance.mp3","mtime":"1691266893","size":"87451","md5":"60be6bca1b3905cd234cff79648b8b5a","crc32":"e7dd5dcd","sha1":"fae4173c41949d814670c6bd65b27708b0e93130"},{"name":"disc1\/02.02. Waratah Festival.afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/02.02. Waratah Festival.mp3","mtime":"1691267356","size":"41912","md5":"c8a6814bfb5d6fce45103f45dcc95dce","crc32":"408a3505","sha1":"0255f52d00c8a71efd7fd7c7527c4b3ba137d402"},{"name":"disc1\/02.02. Waratah Festival.mp3","source":"derivative","creator":"Light Concert Orchestra; Kurt Herweg","title":"Waratah Festival","track":"2","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"173","length":"207.62","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691261964","size":"4575367","md5":"744575d91c11f2ece72e1b8bbf1d7a7d","crc32":"0019c827","sha1":"a3626c779a9cba4f50796f4e54854701cdd2a1ee"},{"name":"disc1\/02.02. Waratah Festival.png","source":"derivative","format":"PNG","original":"disc1\/02.02. Waratah Festival.mp3","mtime":"1691265903","size":"40912","md5":"f6c872a6eb11a82ba41afaf81a6b6b91","crc32":"d5acb58e","sha1":"7d1e94393b82a0a626254cb8ba224e7d3b25f027"},{"name":"disc1\/02.02. Waratah Festival_spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/02.02. Waratah Festival.mp3","mtime":"1691266772","size":"132877","md5":"470cc16de9a929a66bd1b6431627cf42","crc32":"44d68712","sha1":"4da85145224f19c7a4e904fd9c410c891499ee96"},{"name":"disc1\/02.03. Myuna Moon.afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/02.03. Myuna Moon.mp3","mtime":"1691267111","size":"53072","md5":"3987dccc6397f77cc4359005a133bf78","crc32":"faf4e6ed","sha1":"eb4185edf51eba985cb20cde34f3cd7c5d95a116"},{"name":"disc1\/02.03. Myuna Moon.mp3","source":"derivative","creator":"Light Concert Orchestra; Kurt Herweg","title":"Myuna Moon","track":"3","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"184","length":"280.34","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691261981","size":"6532356","md5":"5001d7ebaa1fd474ae942b0fa5bc4ece","crc32":"40d80f5e","sha1":"bc95c6d4a8146ddbedbb872e1506a26c9cb8c4ac"},{"name":"disc1\/02.03. Myuna Moon.png","source":"derivative","format":"PNG","original":"disc1\/02.03. Myuna Moon.mp3","mtime":"1691262242","size":"35378","md5":"939898c46408084b9fa9106b3e793faf","crc32":"86445ad3","sha1":"3eae69027c0f729b4bdce738caa52e0d26f343b3"},{"name":"disc1\/02.03. Myuna Moon_spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/02.03. Myuna Moon.mp3","mtime":"1691266814","size":"164143","md5":"a395ec2ea25d4459b21db0096cbbafb5","crc32":"1b06b6a2","sha1":"095980d01ac818d0a5699b4644d37892a7150b53"},{"name":"disc1\/02.04. The Cheeky Possum.afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/02.04. The Cheeky Possum.mp3","mtime":"1691267262","size":"30736","md5":"ebdea6e1b785feee6d96a9d119629ad0","crc32":"de3744b1","sha1":"50fa31c0d00f1550237a3a6a023d7ed2e0429321"},{"name":"disc1\/02.04. The Cheeky Possum.mp3","source":"derivative","creator":"A.B.C. Sydney Dance Band; Jim Gussey","title":"The Cheeky Possum","track":"4","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"189","length":"159.94","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691261991","size":"3856666","md5":"31ca37694c11bc75450f8041905b3e01","crc32":"28282e01","sha1":"661d22aadea394559b1ffa521832b1a664623d19"},{"name":"disc1\/02.04. The Cheeky Possum.png","source":"derivative","format":"PNG","original":"disc1\/02.04. The Cheeky Possum.mp3","mtime":"1691265860","size":"37849","md5":"b32648db833ab5d2c28fe17efd3b528a","crc32":"85c24acb","sha1":"52f1903e84b15ed27c2c6de2fc2b7b807d1646f9"},{"name":"disc1\/02.04. The Cheeky Possum_spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/02.04. The Cheeky Possum.mp3","mtime":"1691266956","size":"111945","md5":"07a9d7255ade89fdf099592ddb75e7f3","crc32":"5f59ccb8","sha1":"6c0eeb16ff236b2a7071a9b691d27e9ec985a05c"},{"name":"disc1\/02.05. Australian Summer.afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/02.05. Australian Summer.mp3","mtime":"1691267577","size":"48504","md5":"930c52d1e6a3f907b305e9e2c6853c72","crc32":"3cb30b4a","sha1":"439cbd11c9f1dd0c9ed105c684d35b3b04ea45c7"},{"name":"disc1\/02.05. Australian Summer.mp3","source":"derivative","creator":"West Australian Symphony Orchestra; John Farnsworth Hall","title":"Australian Summer","track":"5","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"181","length":"229.63","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691262017","size":"5270835","md5":"a508dedd6c3d602325bcfc2050c3ac31","crc32":"13f63ff2","sha1":"051abd188cbd5e5eccd38bbf33f315eb53391e18"},{"name":"disc1\/02.05. Australian Summer.png","source":"derivative","format":"PNG","original":"disc1\/02.05. Australian Summer.mp3","mtime":"1691262838","size":"33879","md5":"e10a9f04f97ca072ce18b4b5eee60cd4","crc32":"d9753996","sha1":"c756edf6078a34cba922803dcf3bcad952562b65"},{"name":"disc1\/02.05. Australian Summer_spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/02.05. Australian Summer.mp3","mtime":"1691267039","size":"141083","md5":"2c7042aa5d9be9a2b63c701e7cb542e1","crc32":"d3116604","sha1":"b0a69a437cf5b5bd0582979c33e0607708feaf78"},{"name":"disc1\/02.06. Riding The Surf .afpk","source":"derivative","format":"Columbia Peaks","original":"disc1\/02.06. Riding The Surf .mp3","mtime":"1691267511","size":"35152","md5":"ee6413373e529694e9f7b3228fc67185","crc32":"ad5f9273","sha1":"17c060a25f8cee278165615dc013b5e5257b3ae1"},{"name":"disc1\/02.06. Riding The Surf .mp3","source":"derivative","creator":"Light Concert Orchestra; Kurt Herweg","title":"Riding The Surf","track":"6","album":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","bitrate":"186","length":"174.34","format":"VBR MP3","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","mtime":"1691262028","size":"4118814","md5":"bfbaafb51e81d81fe1b149e540fe9489","crc32":"9d48e2bc","sha1":"f213cda2819bf32b70cf72b7a84a032055d218ad"},{"name":"disc1\/02.06. Riding The Surf .png","source":"derivative","format":"PNG","original":"disc1\/02.06. Riding The Surf .mp3","mtime":"1691262535","size":"37595","md5":"5fbcb22d8c9dfa4f3dff7f629cc9e84b","crc32":"a6dd7461","sha1":"a37fe5965d51be32e37879ba0c5ea662bb20ee18"},{"name":"disc1\/02.06. Riding The Surf _spectrogram.png","source":"derivative","format":"Spectrogram","original":"disc1\/02.06. Riding The Surf .mp3","mtime":"1691265991","size":"120665","md5":"f9333ce6e5857c55c0c4a922661f689e","crc32":"b87e5526","sha1":"5e127652c69c9c9e9aa136ac21fc206e1339bd36"},{"name":"disc1\/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_disc1side1.flac","source":"original","mtime":"1583327204","size":"361454390","md5":"f4168aee88f6acab4a1f505b83398f20","crc32":"21433708","sha1":"40828e74135b2c2589040b7a86ad5f2ad8baee22","format":"24bit Flac","length":"1228","height":"0","width":"0","track":"01","comment":"Processed by SoX"},{"name":"disc1\/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_disc1side1.opus","source":"original","mtime":"1583327247","size":"9683685","md5":"989863ffb26d2517eebba7f2dd794200","crc32":"2f5b6560","sha1":"f5b40a258fbbba85ccc15d4864c2130e4f11fb99","format":"Unknown"},{"name":"disc1\/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_disc1side1.png","source":"derivative","format":"PNG","original":"disc1\/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_disc1side1.flac","mtime":"1583328603","size":"33228","md5":"c33d5ca5581548cdcd7839eea3c116ae","crc32":"bddf2860","sha1":"3c2594b3682f5688d725fc0fa66f2bcf486dd18b"},{"name":"disc1\/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_disc1side2.flac","source":"original","mtime":"1583327527","size":"355243524","md5":"e9e343e9892acc11a1a9a9c507c4c1f9","crc32":"a5c3cb7c","sha1":"0c1657145acc0b6acc5614b0693d9e0865831418","format":"24bit Flac","length":"1216.8","height":"0","width":"0","track":"02","comment":"Processed by SoX"},{"name":"disc1\/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_disc1side2.opus","source":"original","mtime":"1583327225","size":"9796806","md5":"5f4b0198812a1923ed4192a3f0dba970","crc32":"4e35d45b","sha1":"3bec6f398d26989f99dd08f2b767cea4b7f96be4","format":"Unknown"},{"name":"disc1\/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_disc1side2.png","source":"derivative","format":"PNG","original":"disc1\/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_disc1side2.flac","mtime":"1583328587","size":"35144","md5":"1e91cfa71b386312d9ec4e1e9688be7d","crc32":"70af93e9","sha1":"53ce7e34b4729c719dd8ae5eea3de5918e12deaa"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j.pdf","source":"derivative","pdf_module_version":"0.0.23","format":"Text PDF","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_page_numbers.json","mtime":"1691267834","size":"10069513","md5":"a5172331ea1b889223483c9c3d2c1d79","crc32":"d9adc1aa","sha1":"d6e52db3b94d6222152c7a33cb02fb0734e02281"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_archive.torrent","source":"metadata","btih":"bc5a8d27e156f054ff28c33334784196ba3291d8","mtime":"1756841277","size":"49723","md5":"9e9da5ddb7d5ba6cd61a12851c86a630","crc32":"a6a1a88b","sha1":"5704d6ddd189c40446df2af798bcefcea613d89a","format":"Archive BitTorrent"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_chocr.html.gz","source":"derivative","ocr":"tesseract 5.0.0-1-g862e","ocr_parameters":"-l eng","ocr_module_version":"0.0.14","ocr_detected_script":"Arabic","ocr_detected_script_conf":"0.3720","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","format":"chOCR","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_jp2.zip","mtime":"1639625818","size":"25888","md5":"cdac52c1b6b30ab371a6229530dd3b94","crc32":"f68033c2","sha1":"33efd6f82b849af27969a70005da64249af26ff1"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_djvu.txt","source":"derivative","format":"DjVuTXT","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_djvu.xml","mtime":"1639626625","size":"1715","md5":"dd907fcb85c985532dfbd4d08645b253","crc32":"c6b4b5c1","sha1":"52085c5fd88aadd0b0af3d01abc7903b383caa35"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_djvu.xml","source":"derivative","format":"Djvu XML","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_hocr.html","mtime":"1639626164","size":"27200","md5":"d74442192d9ece3200e808b8c676280f","crc32":"8cc809ae","sha1":"685698f8d18a41c195efd3dbca620ab6c74d1c6b"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_files.xml","source":"original","format":"Metadata","md5":"25a5ce5a99f64f183510d79e6ba98834","summation":"md5"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_hocr.html","source":"derivative","hocr_char_to_word_module_version":"1.0.0","hocr_char_to_word_hocr_version":"1.1.2","ocr_parameters":"-l eng","ocr_module_version":"0.0.14","ocr_detected_script":"Arabic","ocr_detected_script_conf":"0.3720","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","format":"hOCR","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_chocr.html.gz","mtime":"1639626057","size":"53409","md5":"2c8d26895e8b7b15429e9f87937645fa","crc32":"0d78da5e","sha1":"e86942cc25844a42424c8f4fa61716d7eb4193b4"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_hocr_pageindex.json.gz","source":"derivative","hocr_pageindex_module_version":"1.0.0","hocr_pageindex_hocr_version":"1.1.0","format":"OCR Page Index","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_hocr.html","mtime":"1639626326","size":"83","md5":"fec89172a703bc68ea5e3ad9ebb272ea","crc32":"5bda6609","sha1":"6e0f5620b07e0e7f38ff33fed4449490095f0a38"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_hocr_searchtext.txt.gz","source":"derivative","hocr_fts_text_module_version":"1.1.0","hocr_fts_text_hocr_version":"1.1.0","word_conf_0_10":"14","word_conf_11_20":"11","word_conf_21_30":"2","word_conf_31_40":"3","word_conf_41_50":"10","word_conf_51_60":"5","word_conf_61_70":"6","word_conf_71_80":"6","word_conf_81_90":"13","word_conf_91_100":"170","format":"OCR Search Text","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_hocr.html","mtime":"1639626466","size":"889","md5":"ce22efbec5ace9c27be139519e73dc69","crc32":"8771d600","sha1":"c3ab6e2d9f9076e4aeaadf781400bc4b35eae167"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_images.zip","source":"original","mtime":"1581597149","size":"878773920","md5":"eec410c08270c205035fae4faec3b78c","crc32":"34d55aee","sha1":"d492b3d09ed5d9e963ee737aa13ea0a5fb4678f5","format":"Generic Raw Book Zip","filecount":"4"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_itemimage.png","source":"original","mtime":"1581597157","size":"1299521","md5":"f247c6140452d9c593a30e07b48e75b5","crc32":"fb26e7e6","sha1":"fd1d1631bbede6cab83e9d003111933e8bb9895e","format":"Item Image"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_jp2.zip","source":"derivative","format":"Single Page Processed JP2 ZIP","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_images.zip","mtime":"1639622472","size":"20205651","md5":"62c0bb797c7f72e72d6a001dd9e0ada9","crc32":"19aa68c3","sha1":"2130650bd854cfb43dac404b6d31430690fb5266","filecount":"4"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_meta.sqlite","source":"original","mtime":"1583327729","size":"26624","format":"Metadata","md5":"3059a641f6513a04879435671e44355e","crc32":"84dd514b","sha1":"99c31044cf534a5a10172681d024a3631cd0d651"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_meta.xml","source":"original","mtime":"1756841266","size":"4202","format":"Metadata","md5":"5d47a8ecd08730c35260b7a8df327218","crc32":"b872d3e8","sha1":"23fa82063e68c85b0a0cfc11fdcd38db5a3ad84e"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_page_numbers.json","source":"derivative","hocr_pagenumber_module_version":"1.0.3","hocr_pagenumber_hocr_version":"1.1.50","hocr_pagenumber_confidence":"0","format":"Page Numbers JSON","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_hocr.html","mtime":"1691267660","size":"897","md5":"78140259c0ebd2a7450782d6f95a9c29","crc32":"28871234","sha1":"d95f91aee26f2b5dded56c8b658bbcfc9e58ddaf"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_scandata-segmenting.json","source":"original","mtime":"1583326997","size":"43007","md5":"17de0e45ee5a7d40c0734ecd0d624ede","crc32":"4cad038f","sha1":"a1a80bd8fe7fb48c22b364c1570f698af503685d","format":"JSON"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_scandata.json","source":"original","mtime":"1581590413","size":"11229","md5":"b7ed9acaa229f5eb2c7e73482ffb1f1e","crc32":"e4a5d385","sha1":"057dbaf2cb4570c6d3347e49b10583a3cb57ecce","format":"Scandata JSON"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_scandata.xml","source":"derivative","format":"Scandata","original":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_djvu.xml","mtime":"1691267660","size":"1616","md5":"112b51d8964f02e40810ce3ba0ffdb9d","crc32":"e5d3708f","sha1":"ab394bb7de86f3b37a0b31350b223ab4c71603fd"},{"name":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_segments.json","source":"original","mtime":"1583327006","size":"10821","md5":"bda77658fa0ebcce6812061707f5cc4e","crc32":"0a59bed5","sha1":"bfb8b48978880ad690f087ea52c168c3bb287dfb","format":"Segment Data"}],"files_count":75,"item_last_updated":1756841277,"item_size":1704084314,"metadata":{"identifier":"lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j","adaptive_ocr":"true","betterpdf":"true","bookreader-defaults":"mode/1up","boxid":"IA1601309","catalog_time":"267","collection":["album_recordings","vinyl_bostonpubliclibrary","audio_music","unlockedrecordings"],"contributor":"Internet Archive","country":"AU","creator":["Various","A.B.C. Sydney Dance Band","Jim Gussey","John Farnsworth Hall","Kurt Herweg","Light Concert Orchestra","Oswald Cheesman And His Orchestra","West Australian Symphony Orchestra"],"date":"1964","description":"Tracklist:\n\n 1. Cow Cocky In Queen Street - Oswald Cheesman And His Orchestra\n 2. Canberra Caprice - Light Concert Orchestra; Kurt Herweg\n 3. Barley Charlie - A.B.C. Sydney Dance Band; Jim Gussey\n 4. Song Of The Barrier Reef  - Light Concert Orchestra; Kurt Herweg\n 5. Boonoke Dance  - West Australian Symphony Orchestra; John Farnsworth Hall\n 6. Martin Place Midday - West Australian Symphony Orchestra; John Farnsworth Hall\n 7. Waitangi Dance - West Australian Symphony Orchestra; John Farnsworth Hall\n 8. Waratah Festival - Light Concert Orchestra; Kurt Herweg\n 9. Myuna Moon - Light Concert Orchestra; Kurt Herweg\n10. The Cheeky Possum - A.B.C. Sydney Dance Band; Jim Gussey\n11. Australian Summer - West Australian Symphony Orchestra; John Farnsworth Hall\n12. Riding The Surf  - Light Concert Orchestra; Kurt Herweg","external-identifier":["urn:discogs:release:7268997","urn:discogs:master:863506"],"genre":["Classical","Modern"],"language":"eng","lineage":"Technics SL1200MK5 Turntable + Audio-Technica AT95e cartridge > Radio Design Labs EZ-PH1 phono preamp > Focusrite Scarlett 2i2","mediatype":"audio","operator":"associate-klentjohn-postanes@archive.org","ppi":"600","publisher":"His Master's Voice","publisher-catalog-number":"OCLP 7632","scandate":"20200213084748","scanner":"archivelp-cat-cebu01","scanningcenter":"cebu","software_version":"ArchiveCD Version 2.2.55lp","source":"Vinyl LP","source-id":"discogs.com","subject":["Classical","Modern"],"title":"Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand","uploader":"associate-klentjohn-postanes@archive.org","publicdate":"2020-02-13 08:48:32","original-ppi":"1200","identifier-access":"http://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j","identifier-ark":"ark:/13960/t3c04ph7x","imagecount":"4","ripping_software_version":"ArchiveCD Version 2.2.53lp","ripping_date":"20200304130153","disccount":"1","ripping_time":"4371","ripping_operator":"associate-mann-borden@archive.org","ripping_scanner":"archivelp-rip-cebu08","addeddate":"2020-03-04 13:17:13","backup_location":"ia907104_26","derive_submittime":"2023-08-05 18:50:04","ocr":"tesseract 5.0.0-1-g862e","ocr_parameters":"-l eng","ocr_module_version":"0.0.14","ocr_detected_script":"Arabic","ocr_detected_script_conf":"0.3720","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","page_number_confidence":"0","page_number_module_version":"1.0.3","pdf_module_version":"0.0.23"},"page_numbers":{
+    "identifier": "lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j",
+    "format-version": "2",
+    "archive-hocr-tools-version": "1.1.50",
+    "confidence": 0,
+    "pages": [
+        {
+            "leafNum": 0,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 1,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 2,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 3,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        }
+    ]
+},"scandata":{
+    "analytics": {
+        "events": [
+            [
+                "archive_matches", 
+                "tab", 
+                1581583430.137599, 
+                {}
+            ], 
+            [
+                "identify_album", 
+                "tab", 
+                1581583430.13828, 
+                {}
+            ], 
+            [
+                "external_matches", 
+                "tab", 
+                1581583430.14299, 
+                {}
+            ], 
+            [
+                "identify_album", 
+                "tab", 
+                1581583430.143675, 
+                {}
+            ], 
+            [
+                "archive_matches", 
+                "tab", 
+                1581583450.686566, 
+                {}
+            ], 
+            [
+                "identify_album", 
+                "tab", 
+                1581583450.687218, 
+                {}
+            ], 
+            [
+                "external_matches", 
+                "tab", 
+                1581583450.691944, 
+                {}
+            ], 
+            [
+                "identify_album", 
+                "tab", 
+                1581583457.676216, 
+                {}
+            ], 
+            [
+                "item_metadata", 
+                "tab", 
+                1581583457.789545, 
+                {}
+            ], 
+            [
+                "scan_materials", 
+                "tab", 
+                1581583458.560502, 
+                {}
+            ], 
+            [
+                "scan", 
+                "start", 
+                1581583460.95922, 
+                {
+                    "preset": {
+                        "desc": "Cover", 
+                        "dpi": 1200, 
+                        "height": 12800, 
+                        "icon": "ss_lp-cover", 
+                        "left": 70, 
+                        "rotation": null, 
+                        "scantype": "cover", 
+                        "top": 105, 
+                        "width": 12800
+                    }, 
+                    "template": "cover"
+                }
+            ], 
+            [
+                "item_metadata", 
+                "tab", 
+                1581583462.841226, 
+                {}
+            ], 
+            [
+                "scan_materials", 
+                "tab", 
+                1581583470.298091, 
+                {}
+            ], 
+            [
+                "scan", 
+                "complete", 
+                1581583497.424798, 
+                {}
+            ], 
+            [
+                "scan", 
+                "start", 
+                1581583500.960014, 
+                {
+                    "preset": {
+                        "desc": "Cover", 
+                        "dpi": 1200, 
+                        "height": 12800, 
+                        "icon": "ss_lp-cover", 
+                        "left": 70, 
+                        "rotation": null, 
+                        "scantype": "cover", 
+                        "top": 105, 
+                        "width": 12800
+                    }, 
+                    "template": "cover"
+                }
+            ], 
+            [
+                "scan_crop", 
+                "oneshot", 
+                1581583511.602471, 
+                {
+                    "scan": {
+                        "path": "/home/archivelp/.local/share/archivecd/to-process/.tmp.discogs.com.7268997/scans/tmp/tmpGPZ448.png"
+                    }
+                }
+            ], 
+            [
+                "scan", 
+                "complete", 
+                1581583529.787157, 
+                {}
+            ], 
+            [
+                "scan", 
+                "start", 
+                1581583533.88102, 
+                {
+                    "preset": {
+                        "desc": "Full Disc", 
+                        "dpi": 600, 
+                        "height": 11923, 
+                        "icon": "ss_lp-disc", 
+                        "left": 75, 
+                        "rotation": null, 
+                        "scantype": "disc", 
+                        "top": 50, 
+                        "width": 11852
+                    }, 
+                    "template": "full_disc"
+                }
+            ], 
+            [
+                "scan_crop", 
+                "oneshot", 
+                1581583541.583179, 
+                {
+                    "scan": {
+                        "path": "/home/archivelp/.local/share/archivecd/to-process/.tmp.discogs.com.7268997/scans/tmp/tmpNY9CN6.png"
+                    }
+                }
+            ], 
+            [
+                "scan", 
+                "complete", 
+                1581583547.222838, 
+                {}
+            ], 
+            [
+                "scan", 
+                "start", 
+                1581583554.641396, 
+                {
+                    "preset": {
+                        "desc": "Full Disc", 
+                        "dpi": 600, 
+                        "height": 11923, 
+                        "icon": "ss_lp-disc", 
+                        "left": 75, 
+                        "rotation": null, 
+                        "scantype": "disc", 
+                        "top": 50, 
+                        "width": 11852
+                    }, 
+                    "template": "full_disc"
+                }
+            ], 
+            [
+                "scan", 
+                "complete", 
+                1581583566.454142, 
+                {}
+            ], 
+            [
+                "scan_align_disc", 
+                "start", 
+                1581583585.974942, 
+                {
+                    "scan": {
+                        "path": "/home/archivelp/.local/share/archivecd/to-process/.tmp.discogs.com.7268997/scans/tmp/tmpPuPrPn.png"
+                    }
+                }
+            ], 
+            [
+                "scan_align_disc", 
+                "complete", 
+                1581583592.686892, 
+                {
+                    "scan": {
+                        "path": "/home/archivelp/.local/share/archivecd/to-process/.tmp.discogs.com.7268997/scans/tmp/tmpPuPrPn.png"
+                    }
+                }
+            ], 
+            [
+                "scan_align_disc", 
+                "start", 
+                1581583600.870245, 
+                {
+                    "scan": {
+                        "path": "/home/archivelp/.local/share/archivecd/to-process/.tmp.discogs.com.7268997/scans/tmp/tmpv7UydT.png"
+                    }
+                }
+            ], 
+            [
+                "scan_align_disc", 
+                "complete", 
+                1581583605.460034, 
+                {
+                    "scan": {
+                        "path": "/home/archivelp/.local/share/archivecd/to-process/.tmp.discogs.com.7268997/scans/tmp/tmpv7UydT.png"
+                    }
+                }
+            ], 
+            [
+                "item_metadata", 
+                "tab", 
+                1581583616.620062, 
+                {}
+            ], 
+            [
+                "disc_metadata", 
+                "tab", 
+                1581583619.615199, 
+                {
+                    "disc_number": 1
+                }
+            ], 
+            [
+                "scan_materials", 
+                "tab", 
+                1581583621.080189, 
+                {}
+            ], 
+            [
+                "review_item", 
+                "tab", 
+                1581583629.023219, 
+                {}
+            ], 
+            [
+                "project", 
+                "complete", 
+                1581583722.500746, 
+                {}
+            ]
+        ], 
+        "tabs": {
+            "archive_matches": {
+                "focus_times": [
+                    {
+                        "end": 1581583430.13828, 
+                        "start": 1581583430.137599
+                    }, 
+                    {
+                        "end": 1581583450.687218, 
+                        "start": 1581583450.686566
+                    }
+                ], 
+                "total_time_focused": 0
+            }, 
+            "disc_metadata": {
+                "focus_times": [
+                    {
+                        "end": 1581583621.080189, 
+                        "start": 1581583619.615199
+                    }
+                ], 
+                "total_time_focused": 1
+            }, 
+            "external_matches": {
+                "focus_times": [
+                    {
+                        "end": 1581583430.143675, 
+                        "start": 1581583430.14299
+                    }, 
+                    {
+                        "end": 1581583457.676216, 
+                        "start": 1581583450.691944
+                    }
+                ], 
+                "total_time_focused": 7
+            }, 
+            "identify_album": {
+                "focus_times": [
+                    {
+                        "end": 1581583430.14299, 
+                        "start": 1581583430.13828
+                    }, 
+                    {
+                        "end": 1581583450.686566, 
+                        "start": 1581583430.143675
+                    }, 
+                    {
+                        "end": 1581583450.691944, 
+                        "start": 1581583450.687218
+                    }, 
+                    {
+                        "end": 1581583457.789545, 
+                        "start": 1581583457.676216
+                    }
+                ], 
+                "total_time_focused": 21
+            }, 
+            "item_metadata": {
+                "focus_times": [
+                    {
+                        "end": 1581583458.560502, 
+                        "start": 1581583457.789545
+                    }, 
+                    {
+                        "end": 1581583470.298091, 
+                        "start": 1581583462.841226
+                    }, 
+                    {
+                        "end": 1581583619.615199, 
+                        "start": 1581583616.620062
+                    }
+                ], 
+                "total_time_focused": 11
+            }, 
+            "review_item": {
+                "focus_times": [
+                    {
+                        "end": 1581583722.500746, 
+                        "start": 1581583629.023219
+                    }
+                ], 
+                "total_time_focused": 93
+            }, 
+            "scan_materials": {
+                "focus_times": [
+                    {
+                        "end": 1581583462.841226, 
+                        "start": 1581583458.560502
+                    }, 
+                    {
+                        "end": 1581583616.620062, 
+                        "start": 1581583470.298091
+                    }, 
+                    {
+                        "end": 1581583629.023219, 
+                        "start": 1581583621.080189
+                    }
+                ], 
+                "total_time_focused": 159
+            }
+        }
+    }, 
+    "log_url": "https://archive.org/download/archivelp-logs-2020-02/2020-02-13T08:42:35Z_94:c6:91:ae:71:86.log", 
+    "technical_metadata": {
+        "discs": []
+    }
+},"scandata-segmenting":{
+    "analytics": {
+        "events": [
+            [
+                "record_and_segment", 
+                "tab", 
+                1583322558.964518, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record", 
+                "start", 
+                1583322777.912321, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record", 
+                "stop", 
+                1583324005.884675, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_tracks", 
+                "oneshot", 
+                1583324007.146469, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_autosegment_tracks", 
+                "start", 
+                1583324007.148374, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_and_segment", 
+                "tab", 
+                1583324008.671818, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_autosegment_tracks", 
+                "complete", 
+                1583324016.299003, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record", 
+                "start", 
+                1583324016.835909, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record", 
+                "stop", 
+                1583324025.62239, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record", 
+                "start", 
+                1583324035.927253, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record", 
+                "stop", 
+                1583325252.543621, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583325455.515207, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583325455.578485, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_tracks", 
+                "oneshot", 
+                1583326836.709203, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_autosegment_tracks", 
+                "start", 
+                1583326836.7108, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_autosegment_tracks", 
+                "complete", 
+                1583326846.370309, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_and_segment", 
+                "tab", 
+                1583326847.669399, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326849.019607, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326849.190202, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326850.054506, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326850.266894, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        1, 
+                        0
+                    ], 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326851.940679, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326852.373982, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326852.679594, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326852.97614, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326853.400462, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326853.486573, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326854.614787, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326855.068219, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        1, 
+                        1
+                    ], 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326855.451403, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326855.482466, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326855.736688, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326856.165469, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326856.419108, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326856.700022, 
+                {
+                    "active_segment_track": 1, 
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326856.978693, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326857.154411, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326857.461432, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326858.088005, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326858.287957, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326858.628368, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326859.071407, 
+                {
+                    "active_segment_track": 2, 
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326859.369971, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326859.579779, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326860.1728, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326860.583954, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326860.954791, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        4, 
+                        0
+                    ], 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326862.006591, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326862.304445, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        3, 
+                        1
+                    ], 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326862.534244, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326862.763611, 
+                {
+                    "active_segment_track": 3, 
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326863.035042, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326863.215477, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326863.910756, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326864.221677, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326864.588512, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326864.78474, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326864.947461, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326866.024848, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326866.121103, 
+                {
+                    "active_segment_track": 4, 
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326866.429127, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326866.64372, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326867.21515, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326867.58311, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326867.854229, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326868.169087, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326868.578198, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        5, 
+                        1
+                    ], 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326869.384895, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326869.708758, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        6, 
+                        0
+                    ], 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326870.026836, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326870.149839, 
+                {
+                    "active_segment_track": 5, 
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326870.44383, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326870.655489, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326870.776496, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326871.050128, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326871.241982, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326871.666594, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326871.821691, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326872.904944, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326873.251555, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        6, 
+                        1
+                    ], 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326875.011398, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326875.182215, 
+                {
+                    "active_segment_track": 6, 
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326876.780574, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 1
+                }
+            ], 
+            [
+                "record_and_segment", 
+                "tab", 
+                1583326876.836387, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326878.973861, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326879.189569, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326879.899805, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326880.026815, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326881.515996, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326881.90864, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        1, 
+                        0
+                    ], 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326882.538865, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326882.572301, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326883.097088, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326884.068364, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326884.184957, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326884.331767, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326885.332435, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326885.857984, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        2, 
+                        0
+                    ], 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326886.370645, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326886.633467, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        1, 
+                        1
+                    ], 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326886.930894, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326887.160659, 
+                {
+                    "active_segment_track": 7, 
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326887.475049, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326887.62764, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326887.889567, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326888.124096, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326888.631921, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326888.962177, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326889.359942, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        3, 
+                        0
+                    ], 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326889.939087, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326890.224234, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        2, 
+                        1
+                    ], 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326890.534272, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326890.647688, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326890.928119, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326891.274558, 
+                {
+                    "active_segment_track": 8, 
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326891.534535, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326891.746311, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326892.029899, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326892.203399, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326892.637467, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326892.810775, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326893.286338, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326893.592084, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326893.957291, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        4, 
+                        0
+                    ], 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326894.611548, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326894.925024, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        3, 
+                        1
+                    ], 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326895.291686, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326895.436468, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326895.678268, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326896.075697, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326896.364567, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326897.871642, 
+                {
+                    "active_segment_track": 9, 
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326898.141208, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326898.19932, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326898.366866, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326898.799497, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326898.836649, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326900.354058, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326900.786007, 
+                {
+                    "active_segment_track": 10, 
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326901.060562, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326901.241043, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326901.523801, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326901.693145, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326902.0472, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326902.243849, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326902.866904, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326903.211506, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326903.554281, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        6, 
+                        0
+                    ], 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326904.076383, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326904.407945, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        5, 
+                        1
+                    ], 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326904.905923, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326905.190662, 
+                {
+                    "active_segment_track": 11, 
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326905.534766, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "stop", 
+                1583326905.645106, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326905.767197, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "start", 
+                1583326906.018546, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_scrolling", 
+                "complete", 
+                1583326906.173415, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_playback", 
+                "start", 
+                1583326907.133931, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "start", 
+                1583326907.974138, 
+                {
+                    "disc_number": 1, 
+                    "segment_edge": [
+                        6, 
+                        1
+                    ], 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_edit", 
+                "complete", 
+                1583326911.116163, 
+                {
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "record_segment_locked", 
+                "oneshot", 
+                1583326911.327861, 
+                {
+                    "active_segment_track": 12, 
+                    "disc_number": 1, 
+                    "side_index": 2
+                }
+            ], 
+            [
+                "project", 
+                "complete", 
+                1583326913.621216, 
+                {}
+            ]
+        ], 
+        "tabs": {
+            "record_and_segment": {
+                "focus_times": [
+                    {
+                        "end": 1583324008.671818, 
+                        "start": 1583322558.964518
+                    }, 
+                    {
+                        "end": 1583326847.669399, 
+                        "start": 1583324008.671818
+                    }, 
+                    {
+                        "end": 1583326876.836387, 
+                        "start": 1583326847.669399
+                    }, 
+                    {
+                        "end": 1583326913.621216, 
+                        "start": 1583326876.836387
+                    }
+                ], 
+                "total_time_focused": 4355
+            }
+        }
+    }, 
+    "log_url": "https://archive.org/download/archivelp-logs-2020-03/2020-03-04T11:47:39Z_94:c6:91:a7:f0:c2.log", 
+    "technical_metadata": {
+        "discs": []
+    }
+},"segments":[{"tracks": [{"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "1", "artist": "Oswald Cheesman And His Orchestra", "disc": "1", "title": "Cow Cocky In Queen Street"}, "segments": {"initial": {"duration": 222023, "start": 6702, "confidence": 0.0, "end": 228725}, "final": {"duration": 221375, "start": 7350, "end": 228725}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "Cow Cocky In Queen Street", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "Oswald Cheesman And His Orchestra", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "1"}}, {"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "2", "artist": "Light Concert Orchestra; Kurt Herweg", "disc": "1", "title": "Canberra Caprice"}, "segments": {"initial": {"duration": 97781, "start": 228725, "confidence": 0.0, "end": 326507}, "final": {"duration": 97781, "start": 228725, "end": 326507}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "Canberra Caprice", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "Light Concert Orchestra; Kurt Herweg", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "2"}}, {"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "3", "artist": "A.B.C. Sydney Dance Band; Jim Gussey", "disc": "1", "title": "Barley Charlie"}, "segments": {"initial": {"duration": 144172, "start": 326507, "confidence": 0.0, "end": 470679}, "final": {"duration": 145469, "start": 326507, "end": 471976}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "Barley Charlie", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "A.B.C. Sydney Dance Band; Jim Gussey", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "3"}}, {"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "4", "artist": "Light Concert Orchestra; Kurt Herweg", "disc": "1", "title": "Song Of The Barrier Reef "}, "segments": {"initial": {"duration": 206626, "start": 470679, "confidence": 0.0, "end": 677306}, "final": {"duration": 205329, "start": 471976, "end": 677306}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "Song Of The Barrier Reef ", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "Light Concert Orchestra; Kurt Herweg", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "4"}}, {"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "5", "artist": "West Australian Symphony Orchestra; John Farnsworth Hall", "disc": "1", "title": "Boonoke Dance "}, "segments": {"initial": {"duration": 105046, "start": 677306, "confidence": 0.0, "end": 782352}, "final": {"duration": 103489, "start": 677306, "end": 780795}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "Boonoke Dance ", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "West Australian Symphony Orchestra; John Farnsworth Hall", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "5"}}, {"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "6", "artist": "West Australian Symphony Orchestra; John Farnsworth Hall", "disc": "1", "title": "Martin Place Midday"}, "segments": {"initial": {"duration": 423851, "start": 782352, "confidence": 0.0, "end": 1206204}, "final": {"duration": 424500, "start": 780795, "end": 1205295}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "Martin Place Midday", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "West Australian Symphony Orchestra; John Farnsworth Hall", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "6"}}], "target_dir": "disc1", "segmenter_version": "1.0.1", "archivelp_version": "2.2.53lp", "file": "disc1/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_disc1side1.flac"}, {"tracks": [{"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "1", "artist": "West Australian Symphony Orchestra; John Farnsworth Hall", "disc": "1", "title": "Waitangi Dance"}, "segments": {"initial": {"duration": 123640, "start": 3066, "confidence": 0.0, "end": 126706}, "final": {"duration": 123958, "start": 3293, "end": 127251}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "Waitangi Dance", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "West Australian Symphony Orchestra; John Farnsworth Hall", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "7"}}, {"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "2", "artist": "Light Concert Orchestra; Kurt Herweg", "disc": "1", "title": "Waratah Festival"}, "segments": {"initial": {"duration": 207355, "start": 126706, "confidence": 0.0, "end": 334061}, "final": {"duration": 207628, "start": 127251, "end": 334880}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "Waratah Festival", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "Light Concert Orchestra; Kurt Herweg", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "8"}}, {"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "3", "artist": "Light Concert Orchestra; Kurt Herweg", "disc": "1", "title": "Myuna Moon"}, "segments": {"initial": {"duration": 278740, "start": 334061, "confidence": 0.0, "end": 612802}, "final": {"duration": 280285, "start": 334880, "end": 615166}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "Myuna Moon", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "Light Concert Orchestra; Kurt Herweg", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "9"}}, {"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "4", "artist": "A.B.C. Sydney Dance Band; Jim Gussey", "disc": "1", "title": "The Cheeky Possum"}, "segments": {"initial": {"duration": 162298, "start": 612802, "confidence": 0.0, "end": 775100}, "final": {"duration": 159934, "start": 615166, "end": 775100}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "The Cheeky Possum", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "A.B.C. Sydney Dance Band; Jim Gussey", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "10"}}, {"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "5", "artist": "West Australian Symphony Orchestra; John Farnsworth Hall", "disc": "1", "title": "Australian Summer"}, "segments": {"initial": {"duration": 228551, "start": 775100, "confidence": 0.0, "end": 1003652}, "final": {"duration": 229551, "start": 775100, "end": 1004652}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "Australian Summer", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "West Australian Symphony Orchestra; John Farnsworth Hall", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "11"}}, {"file_md": {"album": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "track": "6", "artist": "Light Concert Orchestra; Kurt Herweg", "disc": "1", "title": "Riding The Surf "}, "segments": {"initial": {"duration": 176495, "start": 1003652, "confidence": 0.0, "end": 1180147}, "final": {"duration": 174313, "start": 1004652, "end": 1178965}}, "file_tags": {"ALBUM": "Beneath The Southern Cross: Light Orchestral Music Of Australia And New Zealand", "TITLE": "Riding The Surf ", "TOTALDISCS": "1", "TOTALTRACKS": "12", "DATE": "1964", "DISCNUMBER": "1", "DESCRIPTION": "https://archive.org/details/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j", "ARTIST": "Light Concert Orchestra; Kurt Herweg", "ALBUMARTIST": "Various", "GENRE": ["Classical", "Modern"], "TRACKNUMBER": "12"}}], "target_dir": "disc1", "segmenter_version": "1.0.1", "archivelp_version": "2.2.53lp", "file": "disc1/lp_beneath-the-southern-cross-light-orchestra_various-abc-sydney-dance-band-jim-gussey-j_disc1side2.flac"}],"server":"dn601303.us.archive.org","simplelists":{"solo_manifest":{"solo_manifest_dn601303":{"sys_changed_by":{"source":"task","task_id":"5696651492"},"sys_last_changed":"2026-10-10 12:13:31.525719"}}},"solo":true,"uniq":1430968899,"workable_servers":["dn601303.us.archive.org"]}

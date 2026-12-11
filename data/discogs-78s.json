@@ -1,0 +1,505 @@
+[
+ {
+  "release": 10004077,
+  "cat": "G21717",
+  "sides": [
+   "Shuffle Off To Buffalo",
+   "42nd Street"
+  ],
+  "year": "6 Jun 1933"
+ },
+ {
+  "release": 9416878,
+  "cat": "G21741",
+  "sides": [
+   "Have You Ever Been Lonely?",
+   "Sittin' In The Dark"
+  ],
+  "year": "28 Jun 1933"
+ },
+ {
+  "release": 13753677,
+  "cat": "G21845",
+  "sides": [
+   "Eventide",
+   "Original Dixieland One-Step"
+  ],
+  "year": "3 Nov 1933"
+ },
+ {
+  "release": 6952700,
+  "cat": "G22025",
+  "sides": [
+   "Home On The Range",
+   "Yodel-O-De-Ay!"
+  ],
+  "year": "2 May 1934"
+ },
+ {
+  "release": 36701071,
+  "cat": "G22757",
+  "sides": [
+   "In A Little Gypsy Tea Room",
+   "Lights Out"
+  ],
+  "year": "6 May 1936"
+ },
+ {
+  "release": 10004103,
+  "cat": "G22903",
+  "sides": [
+   "One Rainy Afternoon",
+   "San Francisco"
+  ],
+  "year": "1936"
+ },
+ {
+  "release": 10004194,
+  "cat": "G23307",
+  "sides": [
+   "Fifty Million Robins Can't Be Wrong",
+   "Little Old Lady"
+  ],
+  "year": "28 Jan 1938"
+ },
+ {
+  "release": 10004103,
+  "cat": "G22903",
+  "sides": [
+   "One Rainy Afternoon",
+   "San Francisco"
+  ],
+  "year": "?"
+ },
+ {
+  "release": 12558269,
+  "cat": "G22025",
+  "sides": [
+   "Home On The Range",
+   "She Changed Her Hi-De-Hi For His Yo"
+  ],
+  "year": "?"
+ },
+ {
+  "release": 15528078,
+  "cat": "G21804",
+  "sides": [
+   "Keep On The Bright Side",
+   "In The Valley Of The Moon"
+  ],
+  "year": "?"
+ },
+ {
+  "release": 25545805,
+  "cat": "G23675",
+  "sides": [
+   "The Chestnut Tree",
+   "Penny Serenade"
+  ],
+  "year": "?"
+ },
+ {
+  "release": 36520903,
+  "cat": "G22802",
+  "sides": [
+   "Moon Over Miami",
+   "The Whistling Waltz"
+  ],
+  "year": "?"
+ },
+ {
+  "release": 36701071,
+  "cat": "G22757",
+  "sides": [
+   "In A Little Gypsy Tea Room",
+   "Lights Out"
+  ],
+  "year": "?"
+ },
+ {
+  "release": 37185771,
+  "cat": "G21718",
+  "sides": [
+   "I'll Do My Best To Make You Happy",
+   "Pink Elephants"
+  ],
+  "year": "?"
+ },
+ {
+  "release": 37185813,
+  "cat": "G220022",
+  "sides": [
+   "There's A Cabin In The Pines",
+   "There's A Home In Wyomin"
+  ],
+  "year": "?"
+ },
+ {
+  "release": 37185828,
+  "cat": "G23137",
+  "sides": [
+   "Beginner's Luck",
+   "They Can't Take That Away From Me"
+  ],
+  "year": "?"
+ },
+ {
+  "release": 37231779,
+  "cat": "G24167",
+  "sides": [
+   "Make-Believe Island",
+   "Ain't It A Shame About Mame"
+  ],
+  "year": "?"
+ },
+ {
+  "release": 10004077,
+  "cat": "G21717",
+  "sides": [
+   "Shuffle Off To Buffalo",
+   "42nd Street"
+  ],
+  "year": "1933"
+ },
+ {
+  "release": 15902866,
+  "cat": "G21804",
+  "sides": [
+   "Keep On The Bright Side",
+   "In The Valley Of The Moon"
+  ],
+  "year": "1933"
+ },
+ {
+  "release": 23561069,
+  "cat": "G21742",
+  "sides": [
+   "Tell Me To-Night",
+   "Let Me Give My Happiness To You"
+  ],
+  "year": "1933"
+ },
+ {
+  "release": 36998571,
+  "cat": "G22869",
+  "sides": [
+   "Twilight On The Trail",
+   "Blue Bird of Happiness"
+  ],
+  "year": "1933"
+ },
+ {
+  "release": 9416878,
+  "cat": "G21741",
+  "sides": [
+   "Have You Ever Been Lonely?",
+   "Sittin' In The Dark"
+  ],
+  "year": "1933"
+ },
+ {
+  "release": 11210830,
+  "cat": "G22080",
+  "sides": [
+   "The Old Spinning Wheel",
+   "Little Locket Of Long Ago"
+  ],
+  "year": "1934"
+ },
+ {
+  "release": 11210845,
+  "cat": "G22021",
+  "sides": [
+   "Goodnight Little Girl Of My Dreams",
+   "An Orchid To You"
+  ],
+  "year": "1934"
+ },
+ {
+  "release": 13753677,
+  "cat": "G21845",
+  "sides": [
+   "Eventide",
+   "Original Dixieland Onestep"
+  ],
+  "year": "1934"
+ },
+ {
+  "release": 17986648,
+  "cat": "G21837",
+  "sides": [
+   "Mary Rose",
+   "Remember My Forgotten Man"
+  ],
+  "year": "1934"
+ },
+ {
+  "release": 6952700,
+  "cat": "G22025",
+  "sides": [
+   "Home On The Range",
+   "Yodel-O-De-Ay!"
+  ],
+  "year": "1934"
+ },
+ {
+  "release": 15457343,
+  "cat": "G22252",
+  "sides": [
+   "Try To See It My Way",
+   "Dames"
+  ],
+  "year": "1935"
+ },
+ {
+  "release": 20606464,
+  "cat": "G22253",
+  "sides": [
+   "Wagon Wheels",
+   "I Wonder Who’s With You Tonight"
+  ],
+  "year": "1935"
+ },
+ {
+  "release": 11209722,
+  "cat": "G22802",
+  "sides": [
+   "Moon Over Miami",
+   "The Whistling Waltz"
+  ],
+  "year": "1936"
+ },
+ {
+  "release": 15903037,
+  "cat": "G22801",
+  "sides": [
+   "It’s Great To Be In Love Again",
+   "We Saw The Sea"
+  ],
+  "year": "1936"
+ },
+ {
+  "release": 37185789,
+  "cat": "G22757",
+  "sides": [
+   "In A Little Gypsy Tea Room",
+   "Lights Out"
+  ],
+  "year": "1936"
+ },
+ {
+  "release": 9621345,
+  "cat": "G22757",
+  "sides": [
+   "In A Little Gypsy Tea Room",
+   "Lights Out"
+  ],
+  "year": "1936"
+ },
+ {
+  "release": 10004155,
+  "cat": "G23119",
+  "sides": [
+   "Goodnight My Love",
+   "In The Chapel In The Moonlight"
+  ],
+  "year": "1937"
+ },
+ {
+  "release": 11573705,
+  "cat": "G23107",
+  "sides": [
+   "This Year's Kisses",
+   "The Girl On The Police Gazette"
+  ],
+  "year": "1937"
+ },
+ {
+  "release": 36451452,
+  "cat": "G23136",
+  "sides": [
+   "Moonlight And Shadows",
+   "Who's Afraid Of Love?"
+  ],
+  "year": "1937"
+ },
+ {
+  "release": 10004000,
+  "cat": "G23462",
+  "sides": [
+   "On The Road To Gundagai",
+   "Where The Dog Sits On The Tuc"
+  ],
+  "year": "1938"
+ },
+ {
+  "release": 10004035,
+  "cat": "none",
+  "sides": [
+   "On The Road To Gundagai",
+   "Where The Dog Sits On The Tuc"
+  ],
+  "year": "1938"
+ },
+ {
+  "release": 10004178,
+  "cat": "G23305",
+  "sides": [
+   "It Looks Like Rain In Cherry Blossom Lane",
+   "Let Us Be S"
+  ],
+  "year": "1938"
+ },
+ {
+  "release": 10004194,
+  "cat": "G23307",
+  "sides": [
+   "Fifty Million Robins Can't Be Wrong",
+   "Little Old Lady"
+  ],
+  "year": "1938"
+ },
+ {
+  "release": 10004199,
+  "cat": "G23455",
+  "sides": [
+   "Annie Laurie",
+   "Marmalade"
+  ],
+  "year": "1938"
+ },
+ {
+  "release": 10004213,
+  "cat": "G23512",
+  "sides": [
+   "Just A Little Ginger Headed Feller",
+   "Here Pussy, Pussy"
+  ],
+  "year": "1938"
+ },
+ {
+  "release": 11205642,
+  "cat": "G23306",
+  "sides": [
+   "The Greatest Mistake Of My Life",
+   "My Cabin Of Dreams"
+  ],
+  "year": "1938"
+ },
+ {
+  "release": 23359763,
+  "cat": "G23430",
+  "sides": [
+   "Serenade To The Stars",
+   "I Love To Whistle"
+  ],
+  "year": "1938"
+ },
+ {
+  "release": 31632817,
+  "cat": "G23514",
+  "sides": [
+   "Says My Heart",
+   "Sweet Genevieve"
+  ],
+  "year": "1938"
+ },
+ {
+  "release": 10003317,
+  "cat": "G23677",
+  "sides": [
+   "Hungarian Rhapsody",
+   "Blue Danube"
+  ],
+  "year": "1939"
+ },
+ {
+  "release": 10004223,
+  "cat": "G23570",
+  "sides": [
+   "Lambeth Walk",
+   "Music, Maestro, Please"
+  ],
+  "year": "1939"
+ },
+ {
+  "release": 10004249,
+  "cat": "G23675",
+  "sides": [
+   "The Chestnut Tree",
+   "Penny Serenade"
+  ],
+  "year": "1939"
+ },
+ {
+  "release": 10004272,
+  "cat": "G23676",
+  "sides": [
+   "Snake Gully Swagger",
+   "Colorado Sunset"
+  ],
+  "year": "1939"
+ },
+ {
+  "release": 10004616,
+  "cat": "G23816",
+  "sides": [
+   "For Ev'ry Lonely Heart",
+   "Wishing"
+  ],
+  "year": "1939"
+ },
+ {
+  "release": 30940642,
+  "cat": "CT.1650",
+  "sides": [
+   "Snake Gully Swagger",
+   "Colorado Sunset"
+  ],
+  "year": "1939"
+ },
+ {
+  "release": 10004692,
+  "cat": "G23890",
+  "sides": [
+   "Over The Rainbow",
+   "We're Off To See The Wizard"
+  ],
+  "year": "1940"
+ },
+ {
+  "release": 10004722,
+  "cat": "G23978",
+  "sides": [
+   "The Creaking Old Mill On The Creek",
+   "Leanin' On The Old"
+  ],
+  "year": "1940"
+ },
+ {
+  "release": 11201707,
+  "cat": "G23858",
+  "sides": [
+   "Back To Tipperary Days",
+   "Boomps-A-Daisy"
+  ],
+  "year": "1940"
+ },
+ {
+  "release": 9821189,
+  "cat": "G23859",
+  "sides": [
+   "Wings Over The Navy",
+   "There'll Always Be An England"
+  ],
+  "year": "1940"
+ },
+ {
+  "release": 9987306,
+  "cat": "G23889",
+  "sides": [
+   "We're Gonna Hang Out The Washing On The Siegfried Line"
+  ],
+  "year": "1940"
+ }
+]
